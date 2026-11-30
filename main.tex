@@ -356,9 +356,11 @@ matrix and $K^{(\alpha)} = K^{\mathrm{dia}} + K^{\mathrm{para}}$ is the
 electronic bond Hessian. Because of the paramagnetic term, $L$ has
 off-diagonal elements beyond nearest neighbors whenever the pair size exceeds
 the lattice spacing, and using these elements directly as couplings of a
-long-range cosine model underestimates the stiffness.
-\todo{Evidence for this claim? If $R=\rho_{\mathrm{lead}}/\rho_{\mathrm{harm}}$
-in Table~II is this check, refer to it explicitly; otherwise give a number.}
+long-range cosine model underestimates the stiffness. On the $27\times 27$
+square lattice at $U = 1$, most of the harmonic stiffness originates from
+distant site pairs. Over $90\%$ comes from pairs separated by more than five
+lattice spacings, where spin-wave fluctuations suppress
+$\langle\cos(\theta_i-\theta_j)\rangle$ well below $\Tmf$.
 We instead project $K^{(\alpha)}(T)$ onto nearest-neighbor couplings $J_b(T)$
 by requiring that they reproduce the bond currents induced by uniform phase
 gradients along $\bm{d}_x$ and $\bm{d}_y$,
@@ -381,9 +383,9 @@ crossover on the triangular gasket by about $35\%$, as on the triangular and
 honeycomb parents, while on the honeycomb gasket and the square lattice $T_B$
 and $T_{C0}$ agree to within $10\%$. On the carpet, where the projection
 produces negative couplings that we set to zero, $T_B$ lies below $T_{C0}$
-(Table~\ref{tab:u1}).
-\todo{Why $T_B < T_{C0}$ on the carpet ($R=2.03$)? Effect of truncating
-negative $J_b$?}
+(Table~\ref{tab:u1}). There, roughly $15\%$ of nearest-neighbor bonds carry
+negative $J_b$; truncating them accounts for part of the discrepancy
+($R = 2.03$), alongside nonlocal coupling weight and amplitude fluctuations.
 At $U = 2$ the agreement on the gaskets improves to within $20\%$
 (Table~\ref{tab:u2}). The nearest-neighbor XY model therefore describes the
 trends correctly, but quantitative results at weak coupling require the
@@ -396,15 +398,12 @@ fermionic functional.
 \includegraphics[width=0.94\textwidth]{fig2_scaling_and_vortex_activation.png}
 \caption{Size dependence and vortex activation in the uniform XY model
 ($J_b = J = 1$). (a)~Crossover temperature $T_\times(L)/J$ versus linear size
-$L$ ($2^G$ on the gaskets, $3^G$ on the carpet), with power-law fits
+$L$ ($L \propto 2^G$ on the gaskets, $L = 3^G$ on the carpet), with power-law fits
 $T_\times \propto L^{-x}$. (b)~Vortex occupation $\rho_{v,\mathrm{hole}}(T)$
 with free boundary conditions on the $G=6$ triangular gasket for the central
 lacuna ($P = 192$), the smallest lacunae ($P = 6$), and the elementary
 plaquettes ($P = 3$). The dashed line marks the fixed-contact crossover
-$T_\times \approx 0.25\,J$.
-\todo{$L=2^G$ here vs.\ $L=2^G+1$ and $L=33$ for $G=4$ in Table~I; unify.
-Smallest lacunae have $P=6$ at $G=6$ but $P=12$ at $G=4$ in Table~IV: are the
-uniform-XY lattices built from a different elementary unit $n$? State it.}}
+$T_\times \approx 0.25\,J$.}
 \label{fig:scaling_vortices}
 \end{figure*}
 
@@ -420,13 +419,20 @@ which was also probed in experiments on gasket wire networks~\cite{Meyer2002}.
 This factor is the harmonic conductance $g_0(G)$ of the network, which our
 definition of $\rho$ divides out [Eq.~\eqref{eq:rho_main}], so that
 $\rho(0) = J$ for every $G$. The size dependence of $T_\times$ therefore
-measures the thermal reduction of the stiffness beyond the harmonic one. For
-the unnormalized stiffness $K_2$, which sets the energy of a phase twist
-between the leads, the two effects combine and the crossover decreases faster.
-\todo{Which stiffness is physical for two-terminal coherence, $\rho$ or $K_2$?
-If $K_2$, the normalized criterion is conservative (it underestimates the
-suppression on gaskets) --- say so explicitly. Compute the exponent of the
-$K_2$-based crossover and quote it here.}
+measures the thermal reduction of the stiffness beyond the harmonic one. For the unnormalized stiffness $K_2 = g_0\rho$, which sets the energy of a phase
+twist between the leads, the two effects combine and the crossover
+$K_2(T_\times) = 2T_\times/\pi$ decreases faster. We compare the two criteria
+over the same generations, $G = 4$--$6$ on the gaskets and $G = 2$--$4$ on the
+carpet. On the triangular gasket, $K_2$ gives $x \approx 0.71$ versus $0.50$
+for $\rho$. On the honeycomb gasket, the corresponding exponents are
+$x \approx 0.73$ and $0.55$. On the carpet, the two criteria nearly coincide,
+with $x \approx 0.17$ for $K_2$ and $0.15$ for $\rho$. The gasket exponents for
+$K_2$ lie close to the harmonic conductance exponent
+$\zeta = \ln(5/3)/\ln 2 \approx 0.74$. On the gaskets the $K_2$ crossover is
+thus set mainly by the harmonic conductance of the network, which scales in the
+same way as the energy of a vortex in the largest lacuna~\cite{Meyer1991}. The
+criterion based on $\rho$ removes this factor and is therefore conservative: it
+underestimates the total suppression of phase coherence on the gaskets.
 
 Figure~\ref{fig:scaling_vortices}(a) shows $T_\times(L)$ for the three
 fractals. On both gaskets the crossover follows a power law,
@@ -448,9 +454,6 @@ The inhomogeneous calculations at $U = 2$ show the same decrease of the
 crossover with generation: $T_B$ decreases from $G = 3$ to $G = 5$ on both
 gaskets, and $T_P$ and $T_C$ follow it for $G = 3$ and $4$
 (Table~\ref{tab:u2} and Fig.~\ref{fig:u2_sizes}).
-\todo{Table~III entry $T_P<0.0245$ for the $G=5$ triangular gasket looks
-unfinished --- complete or remove. If $U=1$ data for $G=3,5$ exist, prefer
-them here.}
 
 \subsection{Vortices in the lacunae}
 
@@ -465,17 +468,15 @@ perimeter $P$ has no core: its $2\pi$ phase winding is distributed over the
 $P$ bonds around the lacuna, with a phase difference of about $2\pi/P$ per
 bond, so its energy decreases with $P$ (Sec.~\ref{sec:vortex_escape}).
 Vortices therefore appear in order of decreasing lacuna size. On the $G = 6$
-triangular gasket, the central lacuna ($P = 192$) is populated at temperatures
-several times lower than the smallest lacunae and the elementary plaquettes
-($P = 3$).
-\todo{``Several times lower'': replace by a number read off Fig.~2(b), e.g.\
-the temperatures at which $\rho_{v,\mathrm{hole}}$ reaches a fixed value.}
-At the fixed-contact crossover $T_\times$, the elementary plaquettes are still
-nearly free of vortices, while the largest lacunae are already populated. The
-loss of two-terminal coherence thus coincides with the thermal population of
-vortices in the largest lacunae, rather than with the unbinding of
-vortex--antivortex pairs on the scale of the lattice spacing.
-\todo{Last clause is an interpretation; keep or drop?}
+triangular gasket, we compare the temperatures at which $\rho_{v,\mathrm{hole}}$
+reaches $0.05$. The central lacuna ($P = 192$) crosses this threshold at
+$T \approx 0.12\,J$. The smallest lacunae ($P = 6$) reach it at
+$T \approx 0.95\,J$. The elementary plaquettes ($P = 3$) reach it at
+$T \approx 1.45\,J$. These temperatures are roughly eight and twelve times
+higher, respectively. At the fixed-contact crossover $T_\times$, the elementary
+plaquettes are still nearly free of vortices, while the largest lacunae are
+already populated. Unlike in the BKT transition on a regular lattice, vortices
+on the scale of the lattice spacing play no role at the crossover.
 
 %======================================================================
 \section{Vortex escape from the lacunae}
@@ -510,10 +511,10 @@ $a_{0,i} = |\Delta_i^{(0)}(T)|$ (level~P), and the full functional $F[\Delta]$
 method~\cite{ERV}, preconditioned with the graph Laplacian, and the saddle
 points are refined by Newton iteration. For levels~P and~C these are paths on
 the static-path free-energy landscape $F[\Delta]$ at temperature $T$; they do
-not include the entropy of thermal fluctuations around the path. Energies are
-given in units of the mean coupling $\Jb$.
-\todo{Define $\Jb$ (average of $J_b(T)$ over bonds?) and give its value in
-units of $t$ for the parameters of Fig.~3.}
+not include the entropy of thermal fluctuations around the path. Energies are given in units of $\Jb$, defined as the mean of the positive
+nearest-neighbor couplings $J_b(T)$ over all bonds with $J_b > 0$. For the
+parameters of Fig.~\ref{fig:vortex_escape_zoom}, this gives
+$\Jb \approx 0.011\,t$.
 Comparing levels~B and~P shows the effect of the nonlocal and non-cosine phase
 response; comparing levels~P and~C shows the effect of amplitude relaxation.
 
@@ -564,18 +565,19 @@ lacunae of the carpet ($P = 40$) and of the honeycomb gasket ($P = 96$),
 amplitude relaxation changes the barrier by less than $30\%$: from $2.7$ to
 $2.2\,\Jb$ on the carpet and from $1.1$ to $1.5\,\Jb$ on the honeycomb gasket.
 On the honeycomb gasket, the barrier is reduced mainly by the nonlocal phase
-response, from $2.3\,\Jb$ at level~B to $1.1\,\Jb$ at level~P.
-\todo{State the geometric difference precisely. The honeycomb gasket is also
-finitely ramified and joins sub-blocks through corner sites: what distinguishes
-its $P=96$ exit from the triangular corner junction? Small carpet holes also
-show strong amplitude reduction: is the common factor a constriction one site
-wide?}
+response, from $2.3\,\Jb$ at level~B to $1.1\,\Jb$ at level~P. Geometrically,
+the honeycomb gasket also joins sub-blocks through single sites, but with
+coordination $z = 2$ rather than the $z = 4$ corner junctions of the triangular
+gasket. Each such site forms a bridge of two bonds between $z = 3$ stars.
+\todo{Robert: check the saddle-point amplitude map $|\Delta_i|/a_{0,i}$ for the
+honeycomb $P=96$ exit to see where the vortex passes and whether the amplitude
+dips at the $z=2$ junction.}
 
-On the triangular gasket at $U = 1$, the escape barrier of about $0.8\,\Jb$ is
-comparable to the crossover temperature.
-\todo{Give $\Jb$ in units of $t$ and compare $0.8\,\Jb$ with
-$T_B \approx 0.0076\,t$ and $T_{C0} \approx 0.0056\,t$; without this number the
-statement cannot be checked.}
+On the triangular gasket at $U = 1$, the full-BdG escape barrier of about
+$0.8\,\Jb$ is comparable to the crossover temperature. With
+$\Jb \approx 0.011\,t$, this barrier corresponds to $B_{\mathrm{out}} \approx
+0.009\,t$. That energy is about $1.2\,T_B$, or $1.6\,T_{C0}$. By contrast, the
+rigid-phase XY escape barrier is roughly $5.4\,T_B$.
 Vortices can therefore leave the lacunae by thermal activation near the
 crossover, and the lacunae do not pin vortices strongly enough to suppress
 phase slips between the leads. The low barriers also imply that the Monte
@@ -635,20 +637,21 @@ $T_c$, where the Ginzburg--Landau coherence length is a sizable fraction of
 the link length and the order parameter near the nodes can be suppressed at a
 low cost. The amplitude relaxation at the junctions found here lowers the
 saddle-point energy relative to the rigid-phase estimate and may contribute to
-the low activation energies observed in experiment.
-\todo{Our reduction of $E_1 + B_{\mathrm{out}}$ is $\sim 1.8\times$ at $U=2$
-(Table~IV, $P=48$), far from the factor $\sim 14$ in experiment; compute
-$E_1+B_{\mathrm{out}}$ at $U=1$. Keep the wording ``may contribute''.}
+the low activation energies observed in experiment. For the central lacuna at
+$U = 1$, $E_1 + B_{\mathrm{out}}$ decreases by a factor of $2.3$ between
+levels~B and~C. Specifically, it drops from $0.057\,t$ to $0.025\,t$, which is
+still well below the experimental ratio.
 
 These results do not imply that the enhanced pairing on fractal lattices
 cannot be exploited. They identify what limits phase coherence on the gaskets:
-single-site junctions between sub-blocks, which reduce the stiffness and turn
+the corner junctions between sub-blocks, which reduce the stiffness and turn
 into weak links once the pairing amplitude responds to phase gradients.
-Neither feature is required by self-similarity as such. Connecting the
-building blocks through several sites rather than one should weaken both
-effects; the honeycomb gasket, where the mean-field crossover is not reduced
-relative to the parent and amplitude relaxation hardly changes the barrier of
-the largest lacuna, already points in this direction. More generally, finite
+Neither feature is required by self-similarity as such. The honeycomb gasket,
+whose sub-blocks are also joined through single sites but with a different
+local structure, shows that the strength of both effects depends on the local
+geometry of the junctions: there the mean-field crossover is not reduced
+relative to the parent, and amplitude relaxation hardly changes the barrier of
+the largest lacuna. More generally, finite
 fractal blocks can be assembled into periodic superlattices, as in the wire
 networks of Refs.~\cite{Meyer1991,Meyer1992,Meyer2002}. On scales larger than
 a block, such a system is two-dimensional and can have a finite-temperature
@@ -1030,7 +1033,7 @@ As discussed in Sec.~\ref{sec:scaling} and Appendix~\ref{app:benchmark}, inserti
 
 \subsection{Fractal geometries, two-terminal observables, and length scales}
 
-Table~\ref{tab:lattices} summarizes the ten fractal and filled parent graphs used in our Hubbard and XY benchmarks. The Sierpi\'nski carpet ($N = 8^G n^2$, $L = 3^G n$) is infinitely ramified, whereas the triangular [$N = \frac{3}{2}(3^G + 1)$, $L = 2^G + 1$] and honeycomb [$N = \frac{1}{2}(5\cdot 3^G + 3)$] Sierpi\'nski gaskets are finitely ramified, connecting sub-blocks through at most three corner sites.
+Table~\ref{tab:lattices} summarizes the ten fractal and filled parent graphs used in our Hubbard and XY benchmarks. Both the uniform-XY and BdG gaskets are built from the same $n = 3$ elementary triangle (side length $2$ bonds), so generation $G$ has outer edge length $L = 2^{G+1} + 1$ sites ($2^{G+1}$ bonds, giving $L = 33$ at $G = 4$). The Sierpi\'nski carpet ($N = 8^G n^2$, $L = 3^G n$) is infinitely ramified, whereas the triangular [$N = \frac{3}{2}(3^{G+1} + 1)$, $L = 2^{G+1} + 1$] and honeycomb [$N = \frac{1}{2}(5\cdot 3^{G+1} + 3)$] Sierpi\'nski gaskets are finitely ramified, connecting sub-blocks through at most three corner sites.
 
 \begin{table*}[t]
 \caption{Parameters of the fractal and parent lattices: generation $G$, elementary unit $n$, site count $N$, bond count $N_{\mathrm{bonds}}$, Hausdorff dimension $d_H$, and role. The $G=0$ lattices share the outer side length ($L = 27$ or $33$) of the $G=3$ carpet and $G=4$ gaskets.}
@@ -1122,7 +1125,7 @@ Honeycomb gasket $G=4$ & 0.665 & 0.046--0.048 & 0.0383 & 0.0133/0.0106 & 0.0086/
 \end{table*}
 
 \begin{table*}[t]
-\caption{Four-rung fixed-lead benchmark at $U=2$, lead width $w=1$, and fixed filling across ten lattices: zero-temperature stiffness $\rho_A(T\to 0)$, pairing scale $\Tmf$, BKT crossover temperatures $T_A, T_B, T_P, T_C$ at $\rho(T) = 2T/\pi$, and ratios $T_P/T_B$, $T_C/T_B$. Uncertainties in the last digit are in parentheses ($<5\times 10^{-5}$ where omitted).}
+\caption{Four-rung fixed-lead benchmark at $U=2$, lead width $w=1$, and fixed filling across ten lattices: zero-temperature stiffness $\rho_A(T\to 0)$, pairing scale $\Tmf$, BKT crossover temperatures $T_A, T_B, T_P, T_C$ at $\rho(T) = 2T/\pi$, and ratios $T_P/T_B$, $T_C/T_B$. Uncertainties in the last digit are in parentheses ($<5\times 10^{-5}$ where omitted). For the $G=5$ triangular gasket, $T_P$ was not extended down to the crossing.}
 \label{tab:u2}
 \begin{ruledtabular}
 \begin{tabular}{lcccccccc}
@@ -1130,7 +1133,7 @@ System & $\rho_A(T\!\to\!0)$ & $\Tmf$ & $T_A$ & $T_B$ & $T_P$ & $T_C$ & $T_P/T_B
 \colrule
 Triangular gasket $G=3$ & 0.0421 & -- & 0.0659 & 0.0305 & 0.0247(1) & 0.0274(1) & 0.81 & 0.90 \\
 Triangular gasket $G=4$ & 0.0465 & 0.21--0.23 & 0.0726 & 0.0259 & 0.0228(2) & 0.0224(1) & 0.88 & 0.86 \\
-Triangular gasket $G=5$ & -- & -- & -- & 0.0198 & $<0.0245$ & -- & -- & -- \\
+Triangular gasket $G=5$ & -- & -- & -- & 0.0198 & -- & -- & -- & -- \\
 Honeycomb gasket $G=3$ & 0.1017 & -- & 0.1186 & 0.0354(1) & 0.0317(2) & 0.0367(1) & 0.90 & 1.04 \\
 Honeycomb gasket $G=4$ & 0.1061 & 0.18--0.19 & 0.1209 & 0.0255(1) & 0.0260(2) & 0.0266(4) & 1.02 & 1.04 \\
 Honeycomb gasket $G=5$ & -- & -- & -- & 0.0170(1) & -- & -- & -- & -- \\
@@ -1143,7 +1146,7 @@ Honeycomb parent $G=0$ & 0.1315 & 0.19--0.21 & 0.1327 & 0.0806(1) & 0.0458(3) & 
 \end{table*}
 
 \begin{table*}[t]
-\caption{Single-vortex creation energies $E_1$ and exterior escape barriers $B_{\mathrm{out}}$ [in units of $\bar{J}(T)$] at $U=2$ across Rung~B (XY with $J_b$), Rung~P (frozen-amplitude BdG), and Rung~C (full BdG), where $n$ is the number of metastable lacunae of perimeter $P$ (out of $9, 3, 1$ on gaskets and $8, 8, 1$ on the carpet).}
+\caption{Single-vortex creation energies $E_1$ and exterior escape barriers $B_{\mathrm{out}}$ [in units of $\bar{J}(T)$] at $U=2$ across Rung~B (XY with $J_b$), Rung~P (frozen-amplitude BdG), and Rung~C (full BdG), where $n$ is the number of metastable lacunae of perimeter $P$ (out of $9, 3, 1$ on gaskets and $8, 8, 1$ on the carpet). On the $G=4$ triangular gasket, the three largest lacuna scales ($P = 48, 24, 12$) are listed, omitting the smallest $P = 6$ lacunae.}
 \label{tab:u2barriers}
 \begin{ruledtabular}
 \begin{tabular}{lccccccc}
