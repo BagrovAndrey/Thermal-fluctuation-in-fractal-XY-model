@@ -370,30 +370,24 @@ with $d_{\alpha,b} = r_{j,\alpha} - r_{i,\alpha}$. The uniform gradients serve
 here only as probes of the kernel $K^{(\alpha)}$; the stiffness itself is
 always computed in the two-terminal geometry of Sec.~\ref{sec:pairing_vs_coherence}.
 
-The comparison with fermionic HMC shows where this nearest-neighbor model is
-reliable. On the gaskets the pairs are small: at $U = 1$, $\xi_{\mathrm{pair}}$
-is about one bond on the triangular gasket and about one elementary hexagon on
-the honeycomb gasket, and half to three-quarters of the weight of the phase
-kernel is on nearest-neighbor bonds. On the carpet and the filled lattices,
-the pairs extend over several bonds and less than a fifth of the kernel weight
-is on nearest neighbors (Table~\ref{tab:u1} and Fig.~\ref{fig:length_scales}).
-At $U = 2$, where the pairs are smaller on all geometries, $T_B$ agrees with
-$T_P$ and $T_C$ to within $20\%$ on both gaskets for $G = 3$ and $4$, whereas
-on the carpet and the filled lattices $T_B$ exceeds $T_C$ by $30$--$60\%$
-(Table~\ref{tab:u2}); there, the full functional is flatter than the cosine
-form at large phase gradients, which lowers the crossover. At $U = 1$ the
-agreement is worse. On the triangular gasket, as on the triangular and
-honeycomb parents, $T_B$ exceeds $T_{C0}$ by about $35\%$, while on the
-honeycomb gasket and the square lattice the two agree to within $10\%$. On the
-carpet, where the projection produces negative couplings that we set to zero,
-$T_B$ lies below $T_{C0}$ (Table~\ref{tab:u1}).
-\todo{Ratios computed from Tables~II--III; verify with Robert. This contradicts
-the original claim that the NN XY model is accurate on gaskets at $U=1$, so the
-Conclusions must be narrowed to $U=2$. Why does $T_B < T_{C0}$ on the carpet
-($R=2.03$)? Effect of truncating negative $J_b$?}
-The nearest-neighbor XY model thus reproduces the fermionic crossover on the
-gaskets at intermediate coupling, while at weak coupling it gives the
-crossover only to within a few tens of percent.
+The comparison with fermionic HMC shows how far this nearest-neighbor model
+can be trusted. On the gaskets the pairs are small: at $U = 1$,
+$\xi_{\mathrm{pair}}$ is about one bond on the triangular gasket and about one
+elementary hexagon on the honeycomb gasket, and half to three-quarters of the
+weight of the phase kernel is on nearest-neighbor bonds, compared with less
+than a fifth on the carpet and the filled lattices (Table~\ref{tab:u1} and
+Fig.~\ref{fig:length_scales}). The XY model nevertheless overestimates the
+crossover on the triangular gasket by about $35\%$, as on the triangular and
+honeycomb parents, while on the honeycomb gasket and the square lattice $T_B$
+and $T_{C0}$ agree to within $10\%$. On the carpet, where the projection
+produces negative couplings that we set to zero, $T_B$ lies below $T_{C0}$
+(Table~\ref{tab:u1}).
+\todo{Why $T_B < T_{C0}$ on the carpet ($R=2.03$)? Effect of truncating
+negative $J_b$?}
+At $U = 2$ the agreement on the gaskets improves to within $20\%$
+(Table~\ref{tab:u2}). The nearest-neighbor XY model therefore describes the
+trends correctly, but quantitative results at weak coupling require the
+fermionic functional.
 
 \subsection{Size dependence of the crossover}
 
@@ -450,17 +444,13 @@ sizes does not imply a finite-temperature transition for $G \to \infty$, and
 finite-size scaling for the XY model on the carpet argues against
 one~\cite{Carpet13}.
 
-The BdG-derived couplings change the size dependence mainly at small $G$. From
-$T_B$ at $U = 2$ (Table~\ref{tab:u2}) we obtain local exponents
-$x_G = \log_2[T_B(G)/T_B(G+1)]$. On the honeycomb gasket,
-$x_3 \approx 0.47$ and $x_4 \approx 0.58$, close to the uniform value. On the
-triangular gasket, $x_3 \approx 0.24$ and $x_4 \approx 0.39$, so the exponent
-approaches the uniform value only gradually.
-\todo{Local exponents are two-point estimates from Table~III; check that $T_B$
-at $G=5$ uses the same $w$ and filling. Table~III entry $T_P<0.0245$ for the
-$G=5$ triangular gasket looks unfinished --- complete or remove.}
-The frozen-amplitude and full HMC results for $G = 3$ and $4$ show the same
-decrease of the crossover with generation (Fig.~\ref{fig:u2_sizes}).
+The inhomogeneous calculations at $U = 2$ show the same decrease of the
+crossover with generation: $T_B$ decreases from $G = 3$ to $G = 5$ on both
+gaskets, and $T_P$ and $T_C$ follow it for $G = 3$ and $4$
+(Table~\ref{tab:u2} and Fig.~\ref{fig:u2_sizes}).
+\todo{Table~III entry $T_P<0.0245$ for the $G=5$ triangular gasket looks
+unfinished --- complete or remove. If $U=1$ data for $G=3,5$ exist, prefer
+them here.}
 
 \subsection{Vortices in the lacunae}
 
@@ -624,19 +614,15 @@ estimate, to the order of the crossover temperature. For the largest lacunae
 of the carpet and of the honeycomb gasket, amplitude relaxation changes the
 escape barriers much less.
 
-On the methodological side, the comparison between levels of description
-shows that phase-only models are least reliable in the regime of interest.
-At weak coupling, where the mean-field enhancement of pairing occurs, an XY
-model with nearest-neighbor couplings derived from the BdG phase Hessian
-captures the trends but overestimates the crossover on the triangular gasket
-by about $35\%$, and it misses the amplitude relaxation that lowers the
-vortex escape barriers at the corner junctions by a factor of several. Only
-at intermediate coupling, where the pairs shrink to the bond scale and the
-mean-field enhancement is absent, does the XY model reproduce the fermionic
-crossover on the gaskets to within $20\%$. Fractal superconductors at weak
-coupling therefore require a treatment that includes the fermionic phase
-response and amplitude fluctuations, and phase-only models can strongly
-overestimate vortex pinning in them.
+On the methodological side, phase-only models are least reliable in the
+regime of interest. At weak coupling, where the mean-field enhancement of
+pairing occurs, an XY model with nearest-neighbor couplings derived from the
+BdG phase Hessian captures the trends but not the crossover temperatures
+quantitatively, and it misses the amplitude relaxation that lowers the vortex
+escape barriers at the corner junctions by a factor of several. Fractal
+superconductors at weak coupling therefore require a treatment that includes
+the fermionic phase response and amplitude fluctuations, and phase-only
+models can strongly overestimate vortex pinning in them.
 
 This last point may be relevant to experiments on superconducting wire
 networks of Sierpi\'nski gaskets~\cite{Meyer1991,Meyer1992}. There, the
