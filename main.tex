@@ -304,7 +304,7 @@ criterion gives the same ratio, $T_{50} \approx 0.0051\,t$ versus $0.023\,t$
 Between $T_{C0}$ and $\Tmf$ the gasket therefore hosts local pairs without
 global phase coherence. Figure~\ref{fig:pairing_vs_coherence}(b) shows this in
 the equal-time pair correlator $G(r) = \operatorname{Re}\langle \Delta_i
-\Delta_j^*\rangle$, averaged over all pairs of sites at [graph] distance $r$.
+\Delta_j^*\rangle$, averaged over all pairs of sites at Euclidean distance $r$.
 At $T \approx 0.36\,T_{C0}$, $G(r)/G(0)$ is nearly independent of $r$ across
 the whole flake. At $T \approx 1.4\,T_{C0}$ and $4\,T_{C0}$, the latter still
 about four times below $\Tmf$, the correlations decay by two to three orders of
@@ -421,9 +421,9 @@ definition of $\rho$ divides out [Eq.~\eqref{eq:rho_main}], so that
 $\rho(0) = J$ for every $G$. The size dependence of $T_\times$ therefore
 measures the thermal reduction of the stiffness beyond the harmonic one. For the unnormalized stiffness $K_2 = g_0\rho$, which sets the energy of a phase
 twist between the leads, the two effects combine and the crossover
-$K_2(T_\times) = 2T_\times/\pi$ decreases faster. We compare the two criteria
-over the same generations, $G = 4$--$6$ on the gaskets and $G = 2$--$4$ on the
-carpet. On the triangular gasket, $K_2$ gives $x \approx 0.71$ versus $0.50$
+$K_2(T_\times) = 2T_\times/\pi$ decreases faster. We compare both criteria over
+the same generations. On the gaskets we use $G = 4$--$6$; on the carpet we use
+$G = 2$--$4$. On the triangular gasket, $K_2$ gives $x \approx 0.71$ versus $0.50$
 for $\rho$. On the honeycomb gasket, the corresponding exponents are
 $x \approx 0.73$ and $0.55$. On the carpet, the two criteria nearly coincide,
 with $x \approx 0.17$ for $K_2$ and $0.15$ for $\rho$. The gasket exponents for
@@ -562,16 +562,17 @@ the central triangular lacuna from $2.9\,\Jb$ (level~P) to $1.3\,\Jb$
 lacunae of the triangular gasket and in all $P = 8$ holes of the carpet, and
 strongly lowers the barriers of the $P = 16$ carpet holes. For the largest
 lacunae of the carpet ($P = 40$) and of the honeycomb gasket ($P = 96$),
-amplitude relaxation changes the barrier by less than $30\%$: from $2.7$ to
-$2.2\,\Jb$ on the carpet and from $1.1$ to $1.5\,\Jb$ on the honeycomb gasket.
+amplitude relaxation changes the barrier by less than $20\%$: from $2.7$ to
+$2.2\,\Jb$ on the carpet and from $1.1$ to $1.0\,\Jb$ on the honeycomb gasket.
 On the honeycomb gasket, the barrier is reduced mainly by the nonlocal phase
 response, from $2.3\,\Jb$ at level~B to $1.1\,\Jb$ at level~P. Geometrically,
 the honeycomb gasket also joins sub-blocks through single sites, but with
 coordination $z = 2$ rather than the $z = 4$ corner junctions of the triangular
 gasket. Each such site forms a bridge of two bonds between $z = 3$ stars.
-\todo{Robert: check the saddle-point amplitude map $|\Delta_i|/a_{0,i}$ for the
-honeycomb $P=96$ exit to see where the vortex passes and whether the amplitude
-dips at the $z=2$ junction.}
+At the full-BdG saddle point for $P = 96$, the vortex crosses one of these
+junctions, where $|\Delta_i|/a_{0,i}$ drops to about $0.09$. Even with
+this local dip, relaxing the amplitude lowers the barrier by less than $10\%$
+relative to level~P.
 
 On the triangular gasket at $U = 1$, the full-BdG escape barrier of about
 $0.8\,\Jb$ is comparable to the crossover temperature. With
@@ -639,8 +640,8 @@ low cost. The amplitude relaxation at the junctions found here lowers the
 saddle-point energy relative to the rigid-phase estimate and may contribute to
 the low activation energies observed in experiment. For the central lacuna at
 $U = 1$, $E_1 + B_{\mathrm{out}}$ decreases by a factor of $2.3$ between
-levels~B and~C. Specifically, it drops from $0.057\,t$ to $0.025\,t$, which is
-still well below the experimental ratio.
+levels~B and~C, which is still well below the experimental ratio. Specifically,
+it drops from $0.057\,t$ to $0.025\,t$.
 
 These results do not imply that the enhanced pairing on fractal lattices
 cannot be exploited. They identify what limits phase coherence on the gaskets:
@@ -1163,7 +1164,7 @@ Carpet $G=3$ ($T=0.0511$) & 8 & 5.07 & 0.97 & 4, 4.13 & 0.60--0.62 & 0, \phantom
 \colrule
 Honeycomb $G=4$ ($T=0.0285$) & 24 & 1.47 & 1.54 & 9, 1.76 & 0.35--0.42 & 9, 1.74 & 0.24--1.68 \\
  & 48 & 0.84 & 1.99 & 3, 1.01 & 0.81--0.83 & 3, 1.00 & 0.68--1.08 \\
- & 96 & 0.47 & 2.25 & 1, 0.57 & 1.12 & 1, 0.57 & 1.45 \\
+ & 96 & 0.47 & 2.25 & 1, 0.57 & 1.12 & 1, 0.57 & 1.03 \\
 \end{tabular}
 \end{ruledtabular}
 \end{table*}
