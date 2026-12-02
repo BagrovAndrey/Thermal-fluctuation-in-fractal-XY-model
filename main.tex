@@ -48,8 +48,8 @@ of phase-incoherent local pairs. The crossover
 temperature on the gaskets decreases algebraically with system size, and
 thermal vortices appear first in the largest lacunae; on the carpet, the size
 dependence is much weaker. Minimum-energy-path calculations further show that
-suppression of the pairing amplitude at the single-site corner junctions of
-the gasket strongly lowers the barriers for vortex escape from the lacunae.
+suppression of the pairing amplitude at the corner junctions of the
+triangular gasket strongly lowers the barriers for vortex escape from the lacunae.
 Because the loss of coherence is tied to these specific geometric features,
 we discuss how modified fractal geometries could retain the enhanced pairing
 while preserving phase coherence.
@@ -170,7 +170,10 @@ and~\ref{app:benchmark}.
 $w=3$. (a)~Two-terminal stiffness $\rho(T)$ from full static-path HMC
 (level~C0); the dashed line is $2T/\pi$ and the shaded bands mark $\Tmf$.
 (b)~Equal-time pair correlator $G(r)/G(0)$ on the gasket at
-$T/T_{C0} \approx 0.36$, $1.4$, and $4.0$.}
+$T/T_{C0} \approx 0.36$, $1.4$, and $4.0$. In panel~(b), the slight upturn at
+$r \gtrsim 12$ ($1.43\,T_{C0}$) reflects the phase-pinned leads at zero twist,
+and the $4\,T_{C0}$ curve terminates at $r = 9$ where $G(r)$ reaches the Monte
+Carlo noise floor.}
 \label{fig:pairing_vs_coherence}
 \end{figure*}
 
@@ -306,9 +309,12 @@ global phase coherence. Figure~\ref{fig:pairing_vs_coherence}(b) shows this in
 the equal-time pair correlator $G(r) = \operatorname{Re}\langle \Delta_i
 \Delta_j^*\rangle$, averaged over all pairs of sites at Euclidean distance $r$.
 At $T \approx 0.36\,T_{C0}$, $G(r)/G(0)$ is nearly independent of $r$ across
-the whole flake. At $T \approx 1.4\,T_{C0}$ and $4\,T_{C0}$, the latter still
-about four times below $\Tmf$, the correlations decay by two to three orders of
-magnitude across the flake, while at $r = 1$--$2$ they remain large.
+the whole flake. At $T \approx 1.4\,T_{C0}$, the correlations beyond a few
+bonds drop by more than an order of magnitude. The highest temperature shown,
+$4\,T_{C0}$, is still about four times below $\Tmf$. There, the correlations
+drop by roughly three orders of magnitude at large distance. At the nearest-
+and next-nearest-neighbor distances, however, they remain at $20$--$40\%$ of
+$G(0)$.
 
 \subsection{Other geometries and stronger coupling}
 
@@ -343,7 +349,7 @@ quadratic phase response of the BdG functional onto a classical XY model on
 the same graph,
 \begin{equation}
 H_{\mathrm{XY}} = -\sum_{b=(i,j)} J_b \cos(\theta_i - \theta_j).
-\label{eq:rung_B_H}
+\label{eq:level_B_H}
 \end{equation}
 The derivation is given in Appendix~\ref{app:hessian}. We freeze the pairing
 amplitudes at their mean-field values $|\Delta_i^{(0)}|$, move the phase
@@ -360,7 +366,7 @@ long-range cosine model underestimates the stiffness. On the $27\times 27$
 square lattice at $U = 1$, most of the harmonic stiffness originates from
 distant site pairs. Over $90\%$ comes from pairs separated by more than five
 lattice spacings, where spin-wave fluctuations suppress
-$\langle\cos(\theta_i-\theta_j)\rangle$ well below $\Tmf$.
+$\langle\cos(\theta_i-\theta_j)\rangle$ even at temperatures well below $\Tmf$.
 We instead project $K^{(\alpha)}(T)$ onto nearest-neighbor couplings $J_b(T)$
 by requiring that they reproduce the bond currents induced by uniform phase
 gradients along $\bm{d}_x$ and $\bm{d}_y$,
@@ -419,20 +425,7 @@ which was also probed in experiments on gasket wire networks~\cite{Meyer2002}.
 This factor is the harmonic conductance $g_0(G)$ of the network, which our
 definition of $\rho$ divides out [Eq.~\eqref{eq:rho_main}], so that
 $\rho(0) = J$ for every $G$. The size dependence of $T_\times$ therefore
-measures the thermal reduction of the stiffness beyond the harmonic one. For the unnormalized stiffness $K_2 = g_0\rho$, which sets the energy of a phase
-twist between the leads, the two effects combine and the crossover
-$K_2(T_\times) = 2T_\times/\pi$ decreases faster. We compare both criteria over
-the same generations. On the gaskets we use $G = 4$--$6$; on the carpet we use
-$G = 2$--$4$. On the triangular gasket, $K_2$ gives $x \approx 0.71$ versus $0.50$
-for $\rho$. On the honeycomb gasket, the corresponding exponents are
-$x \approx 0.73$ and $0.55$. On the carpet, the two criteria nearly coincide,
-with $x \approx 0.17$ for $K_2$ and $0.15$ for $\rho$. The gasket exponents for
-$K_2$ lie close to the harmonic conductance exponent
-$\zeta = \ln(5/3)/\ln 2 \approx 0.74$. On the gaskets the $K_2$ crossover is
-thus set mainly by the harmonic conductance of the network, which scales in the
-same way as the energy of a vortex in the largest lacuna~\cite{Meyer1991}. The
-criterion based on $\rho$ removes this factor and is therefore conservative: it
-underestimates the total suppression of phase coherence on the gaskets.
+measures the thermal reduction of the stiffness beyond the harmonic one.
 
 Figure~\ref{fig:scaling_vortices}(a) shows $T_\times(L)$ for the three
 fractals. On both gaskets the crossover follows a power law,
@@ -449,6 +442,21 @@ $x \approx 0.15$ for $G = 2$--$5$. This slow decrease over a limited range of
 sizes does not imply a finite-temperature transition for $G \to \infty$, and
 finite-size scaling for the XY model on the carpet argues against
 one~\cite{Carpet13}.
+
+For the unnormalized stiffness $K_2 = g_0\rho$, which sets the energy of a phase
+twist between the leads, the two effects combine and the crossover
+$K_2(T_\times) = 2T_\times/\pi$ decreases faster. We compare both criteria over
+the same generations. On the gaskets we use $G = 4$--$6$. On the carpet we use
+$G = 2$--$4$. On the triangular gasket, $K_2$ gives $x \approx 0.71$ versus
+$0.50$ for $\rho$. On the honeycomb gasket, the corresponding exponents are
+$x \approx 0.73$ and $0.55$. On the carpet, the two criteria nearly coincide,
+with $x \approx 0.17$ for $K_2$ and $0.15$ for $\rho$. The gasket exponents for
+$K_2$ lie close to the harmonic conductance exponent
+$\zeta = \ln(5/3)/\ln 2 \approx 0.74$. On the gaskets the $K_2$ crossover is
+thus set mainly by the harmonic conductance of the network, which scales in the
+same way as the energy of a vortex in the largest lacuna~\cite{Meyer1991}. The
+criterion based on $\rho$ removes this factor and is therefore conservative: it
+underestimates the total suppression of phase coherence on the gaskets.
 
 The inhomogeneous calculations at $U = 2$ show the same decrease of the
 crossover with generation: $T_B$ decreases from $G = 3$ to $G = 5$ on both
@@ -559,8 +567,8 @@ At $U = 1$, the smaller lacunae of the triangular ($P \le 12$) and honeycomb
 functional. At $U = 2$, amplitude relaxation reduces the escape barrier from
 the central triangular lacuna from $2.9\,\Jb$ (level~P) to $1.3\,\Jb$
 (level~C). It also removes the metastable states in six of the nine $P = 12$
-lacunae of the triangular gasket and in all $P = 8$ holes of the carpet, and
-strongly lowers the barriers of the $P = 16$ carpet holes. For the largest
+lacunae of the triangular gasket and in all $P = 8$ lacunae of the carpet, and
+strongly lowers the barriers of the $P = 16$ carpet lacunae. For the largest
 lacunae of the carpet ($P = 40$) and of the honeycomb gasket ($P = 96$),
 amplitude relaxation changes the barrier by less than $20\%$: from $2.7$ to
 $2.2\,\Jb$ on the carpet and from $1.1$ to $1.0\,\Jb$ on the honeycomb gasket.
@@ -568,11 +576,13 @@ On the honeycomb gasket, the barrier is reduced mainly by the nonlocal phase
 response, from $2.3\,\Jb$ at level~B to $1.1\,\Jb$ at level~P. Geometrically,
 the honeycomb gasket also joins sub-blocks through single sites, but with
 coordination $z = 2$ rather than the $z = 4$ corner junctions of the triangular
-gasket. Each such site forms a bridge of two bonds between $z = 3$ stars.
-At the full-BdG saddle point for $P = 96$, the vortex crosses one of these
-junctions, where $|\Delta_i|/a_{0,i}$ drops to about $0.09$. Even with
-this local dip, relaxing the amplitude lowers the barrier by less than $10\%$
-relative to level~P.
+gasket. Each such site forms a bridge of two bonds between $z = 3$ sites.
+At the $P = 96$ saddle point, the vortex crosses one of these junctions, yet
+amplitude relaxation lowers the barrier by only about $10\%$ relative to
+level~P. At frozen amplitudes the barrier is already low, about $1.1\,\Jb$,
+compared with $2.9\,\Jb$ for the central lacuna of the triangular gasket.
+Amplitude relaxation thus matters most where the phase-only barrier is high, as
+at the $z = 4$ junctions of the triangular gasket.
 
 On the triangular gasket at $U = 1$, the full-BdG escape barrier of about
 $0.8\,\Jb$ is comparable to the crossover temperature. With
@@ -606,8 +616,9 @@ enhancement disappears, but the suppression of coherence remains.
 The suppression is tied to specific geometric features of the gaskets. In the
 uniform XY model, the crossover temperature on the gaskets decreases with
 system size as $L^{-x}$ with $x \approx 0.5$--$0.6$, in addition to the
-harmonic reduction of the network conductance, and thermal vortices appear
-first in the largest lacunae. Such vortices could in principle remain pinned
+harmonic reduction of the network conductance. For the unnormalized stiffness
+the exponent is $x \approx 0.7$, close to the harmonic exponent, and thermal
+vortices appear first in the largest lacunae. Such vortices could in principle remain pinned
 in the lacunae. Minimum-energy-path calculations with the full BdG functional
 show, however, that the pairing amplitude on the single-site corner junctions
 of the triangular gasket is strongly suppressed when a vortex passes through
@@ -638,10 +649,10 @@ $T_c$, where the Ginzburg--Landau coherence length is a sizable fraction of
 the link length and the order parameter near the nodes can be suppressed at a
 low cost. The amplitude relaxation at the junctions found here lowers the
 saddle-point energy relative to the rigid-phase estimate and may contribute to
-the low activation energies observed in experiment. For the central lacuna at
-$U = 1$, $E_1 + B_{\mathrm{out}}$ decreases by a factor of $2.3$ between
-levels~B and~C, which is still well below the experimental ratio. Specifically,
-it drops from $0.057\,t$ to $0.025\,t$.
+the low activation energies observed in experiment. For the central lacuna at $U = 1$, $E_1 + B_{\mathrm{out}}$ decreases from
+$0.057\,t$ at level~B to $0.025\,t$ at level~C. This factor of $2.3$ is much
+smaller than the factor of about $14$ implied by the experiment~\cite{Meyer1992},
+so this mechanism can account for only part of the discrepancy.
 
 These results do not imply that the enhanced pairing on fractal lattices
 cannot be exploited. They identify what limits phase coherence on the gaskets:
@@ -649,10 +660,9 @@ the corner junctions between sub-blocks, which reduce the stiffness and turn
 into weak links once the pairing amplitude responds to phase gradients.
 Neither feature is required by self-similarity as such. The honeycomb gasket,
 whose sub-blocks are also joined through single sites but with a different
-local structure, shows that the strength of both effects depends on the local
-geometry of the junctions: there the mean-field crossover is not reduced
-relative to the parent, and amplitude relaxation hardly changes the barrier of
-the largest lacuna. More generally, finite
+local structure, shows that both effects depend on the local geometry of the
+junctions: its mean-field crossover is not reduced relative to the parent,
+whereas its vortex escape barriers are low already at frozen amplitudes. More generally, finite
 fractal blocks can be assembled into periodic superlattices, as in the wire
 networks of Refs.~\cite{Meyer1991,Meyer1992,Meyer2002}. On scales larger than
 a block, such a system is two-dimensional and can have a finite-temperature
@@ -1025,7 +1035,7 @@ L_{ii} &= \sum_{j \neq i} J_{ij}^{\mathrm{harm}}.
 \end{aligned}
 \label{eq:A58}
 \end{equation}
-As discussed in Sec.~\ref{sec:scaling} and Appendix~\ref{app:benchmark}, inserting the nonlocal couplings $J_{ij}^{\mathrm{harm}}$ directly into Eq.~\eqref{eq:A57} artificially suppresses the stiffness when $\xi_{\mathrm{pair}} > 1$; Rung~B therefore projects the bond Hessian onto nearest-neighbor couplings $J_b(T)$ via Eq.~\eqref{eq:Jb_projection}.
+As discussed in Sec.~\ref{sec:scaling} and Appendix~\ref{app:benchmark}, inserting the nonlocal couplings $J_{ij}^{\mathrm{harm}}$ directly into Eq.~\eqref{eq:A57} artificially suppresses the stiffness when $\xi_{\mathrm{pair}} > 1$; level~B therefore projects the bond Hessian onto nearest-neighbor couplings $J_b(T)$ via Eq.~\eqref{eq:Jb_projection}.
 
 %======================================================================
 \section{Methodological Details and Supplemental Benchmarks}
@@ -1078,7 +1088,7 @@ with $\delta H_p = H_p - \langle H_p\rangle$. Alongside the BKT crossing $\rho(T
 \frac{\rho(T_{50})}{\rho_{\mathrm{ref}}(T_{50})} = \frac{1}{2},
 \label{eq:T50_def}
 \end{equation}
-where $\rho_{\mathrm{ref}}(T)$ is the no-fluctuation stiffness of the same model on the same contacts ($\rho_{\mathrm{harm}}$ for Rung~B, $\rho_A$ for Rungs~P, C0, C), as well as the sheet-rescaled criterion $\rho(T) = 2T/(\pi s)$ with $s = \sigma_{\mathrm{parent}}\,g_0/g_{0,\mathrm{parent}}$ ($\sigma_{\mathrm{parent}} = 1, \sqrt{3}, 1/\sqrt{3}$ for square, triangular, and honeycomb parents).
+where $\rho_{\mathrm{ref}}(T)$ is the no-fluctuation stiffness of the same model on the same contacts ($\rho_{\mathrm{harm}}$ for level~B, $\rho_A$ for levels~P, C0, C), as well as the sheet-rescaled criterion $\rho(T) = 2T/(\pi s)$ with $s = \sigma_{\mathrm{parent}}\,g_0/g_{0,\mathrm{parent}}$ ($\sigma_{\mathrm{parent}} = 1, \sqrt{3}, 1/\sqrt{3}$ for square, triangular, and honeycomb parents).
 
 We characterize the spatial nonlocality of the BdG condensate by three length scales: the Cooper-pair size
 \begin{equation}
@@ -1087,24 +1097,24 @@ We characterize the spatial nonlocality of the BdG condensate by three length sc
 \end{equation}
 which automatically incorporates multiband quantum-geometric contributions~\cite{PT15,CHK23,HUW23,Isk24}; the decay length $\xi_K$ of the site-phase kernel $L_{ij}$; and the Ginzburg--Landau healing length $\xi_{\mathrm{GL}}$ extracted from the inverse amplitude Hessian.
 
-\subsection{Four-rung hierarchy and Monte Carlo protocols}
+\subsection{Four-level hierarchy and Monte Carlo protocols}
 
-To separate mean-field geometry, local phase fluctuations, non-cosine phase anharmonicity, and amplitude relaxation on identical contacts, we use a four-rung hierarchy:
+To separate mean-field geometry, local phase fluctuations, non-cosine phase anharmonicity, and amplitude relaxation on identical contacts, we use a four-level hierarchy:
 \begin{itemize}
-\item \emph{Rung A (self-consistent BdG lead twist):} Solving Eqs.~\eqref{eq:gap_scf}--\eqref{eq:density_scf} with Pulay--Anderson mixing~\cite{And65,Pul80} (reverting to linear mixing near $\Delta_i \to 0$ and avoiding half filling $\mu = -U/2$ on bipartite lattices~\cite{Yan89}) at $\varphi = 0$ and $\varphi = 0.05$, we extract $\rho_A = (2K_E - K_I)/g_0$ with $K_E = 2[\Omega_{\mathrm{MF}}(\varphi) - \Omega_{\mathrm{MF}}(0)]/\varphi^2$ and $K_I = I(\varphi)/\varphi$, cancelling $\mathcal{O}(\varphi^4)$ errors. This matches the frozen-amplitude Schur complement $\rho_K(w) = g_0^{-1}(\bm{t}^T K_{PP}\bm{t} - \bm{t}^T K_{PF} K_{FF}^{-1} K_{FP}\bm{t})$ to four digits across all $w$.
-\item \emph{Rung B (projected nearest-neighbor XY Monte Carlo):} Simulates Eq.~\eqref{eq:rung_B_H} with couplings $J_b(T)$ from Eq.~\eqref{eq:Jb_projection} (truncating rare negative $J_b$ at $U=1$ to zero and tracking the harmonic ratio $R = \rlead/\rho_{\mathrm{harm}}$). We run 64 parallel chains using one Wolff single-cluster update~\cite{Wol89} plus one local Metropolis pass~\cite{Metropolis1953}, adaptive Sokal autocorrelation windows~\cite{MS88} ($\ge 30\tau_{\mathrm{slow}}$), and delete-one-block jackknife errors~\cite{FP89,You15}.
-\item \emph{Rung P (frozen-amplitude BdG HMC):} Samples $e^{-\beta F[a_0 e^{i\theta}]}$ directly over free interior phases $\theta_i$ at fixed $a_{0,i}(T) = |\Delta_i^{(0)}(T)|$ and fixed Hartree potential $-U n_{i\bar{\sigma}}(T)$, using exact Hellmann--Feynman forces $\partial F/\partial(\operatorname{Re}\Delta_i) = 2\operatorname{Re}\Delta_i/U + 2\operatorname{Re} g_i$ and $\partial F/\partial(\operatorname{Im}\Delta_i) = 2\operatorname{Im}\Delta_i/U - 2\operatorname{Im} g_i$ ($g_i = \sum_n f(E_n)u_{in}^*v_{in}$).
-\item \emph{Rungs C0 and C (full static-path BdG HMC):} Sample $e^{-\beta F[\Delta]}$ over both amplitudes and phases on all free interior sites. Rung~C0 ($U=1$) uses unit-mass Cartesian leapfrog trajectories; Rung~C ($U=2$) and Rung~P precondition the phase dynamics with the dense mass matrix
+\item \emph{Level A (self-consistent BdG lead twist):} Solving Eqs.~\eqref{eq:gap_scf}--\eqref{eq:density_scf} with Pulay--Anderson mixing~\cite{And65,Pul80} (reverting to linear mixing near $\Delta_i \to 0$ and avoiding half filling $\mu = -U/2$ on bipartite lattices~\cite{Yan89}) at $\varphi = 0$ and $\varphi = 0.05$, we extract $\rho_A = (2K_E - K_I)/g_0$ with $K_E = 2[\Omega_{\mathrm{MF}}(\varphi) - \Omega_{\mathrm{MF}}(0)]/\varphi^2$ and $K_I = I(\varphi)/\varphi$, cancelling $\mathcal{O}(\varphi^4)$ errors. This matches the frozen-amplitude Schur complement $\rho_K(w) = g_0^{-1}(\bm{t}^T K_{PP}\bm{t} - \bm{t}^T K_{PF} K_{FF}^{-1} K_{FP}\bm{t})$ to four digits across all $w$.
+\item \emph{Level B (projected nearest-neighbor XY Monte Carlo):} Simulates Eq.~\eqref{eq:level_B_H} with couplings $J_b(T)$ from Eq.~\eqref{eq:Jb_projection} (truncating rare negative $J_b$ at $U=1$ to zero and tracking the harmonic ratio $R = \rlead/\rho_{\mathrm{harm}}$). We run 64 parallel chains using one Wolff single-cluster update~\cite{Wol89} plus one local Metropolis pass~\cite{Metropolis1953}, adaptive Sokal autocorrelation windows~\cite{MS88} ($\ge 30\tau_{\mathrm{slow}}$), and delete-one-block jackknife errors~\cite{FP89,You15}.
+\item \emph{Level P (frozen-amplitude BdG HMC):} Samples $e^{-\beta F[a_0 e^{i\theta}]}$ directly over free interior phases $\theta_i$ at fixed $a_{0,i}(T) = |\Delta_i^{(0)}(T)|$ and fixed Hartree potential $-U n_{i\bar{\sigma}}(T)$, using exact Hellmann--Feynman forces $\partial F/\partial(\operatorname{Re}\Delta_i) = 2\operatorname{Re}\Delta_i/U + 2\operatorname{Re} g_i$ and $\partial F/\partial(\operatorname{Im}\Delta_i) = 2\operatorname{Im}\Delta_i/U - 2\operatorname{Im} g_i$ ($g_i = \sum_n f(E_n)u_{in}^*v_{in}$).
+\item \emph{Levels C0 and C (full static-path BdG HMC):} Sample $e^{-\beta F[\Delta]}$ over both amplitudes and phases on all free interior sites. Level~C0 ($U=1$) uses unit-mass Cartesian leapfrog trajectories; level~C ($U=2$) and level~P precondition the phase dynamics with the dense mass matrix
 \begin{equation}
 M = \beta D K_{FF} D, \qquad D = \mathrm{diag}\!\left(\frac{|\Delta_i|}{a_{\mathrm{ref},i}}\right),
 \label{eq:hmc_mass}
 \end{equation}
-whose harmonic modes oscillate at unit frequency so trajectories of length $\tau_{\mathrm{traj}} \simeq \pi/2$ cut autocorrelation times by over an order of magnitude while alternating with four-step Cartesian amplitude updates in Rung~C. In free-boundary Rung-C runs, short-wavelength amplitude noise in vorticity $q_f$ is checked with a graph heat-kernel filter $W_\ell = e^{-\ell^2\mathcal{L}/4}$ ($\ell = 2, 4$).
+whose harmonic modes oscillate at unit frequency so trajectories of length $\tau_{\mathrm{traj}} \simeq \pi/2$ cut autocorrelation times by over an order of magnitude while alternating with four-step Cartesian amplitude updates in level~C. In free-boundary level-C runs, short-wavelength amplitude noise in vorticity $q_f$ is checked with a graph heat-kernel filter $W_\ell = e^{-\ell^2\mathcal{L}/4}$ ($\ell = 2, 4$).
 \end{itemize}
 
 \subsection{Supplemental benchmarks at \texorpdfstring{$U=1$}{U=1} and \texorpdfstring{$U=2$}{U=2}}
 
-Tables~\ref{tab:u1}, \ref{tab:u2}, and~\ref{tab:u2barriers}, together with Figs.~\ref{fig:tbkt_summary}--\ref{fig:vortex_energies}, document the full multi-geometry benchmarks summarized in the main text. At $U=1$ (Table~\ref{tab:u1} and Figs.~\ref{fig:tbkt_summary}--\ref{fig:length_scales}), note that all length scales are given in Euclidean coordinate units where the triangular and square bond length is $a = 1$ while the honeycomb bond length is $a = 1/\sqrt{3} \approx 0.58$. At $U=2$ (Table~\ref{tab:u2} and Figs.~\ref{fig:u2_ladder}--\ref{fig:u2_sizes}), the pair size shrinks below two lattice spacings on all geometries, bringing Rung~B within $\sim 15\%$ of Rungs~P and~C on the gaskets while non-cosine flattening lowers $T_P$ and $T_C$ below $T_B$ on the carpet and filled parents. Finally, Fig.~\ref{fig:vortex_energies} and Table~\ref{tab:u2barriers} detail the perimeter-ordered vortex creation energies $E_1$ and exterior escape barriers $B_{\mathrm{out}}$ across all three fractal families at $U=1$ and $U=2$.
+Tables~\ref{tab:u1}, \ref{tab:u2}, and~\ref{tab:u2barriers}, together with Figs.~\ref{fig:tbkt_summary}--\ref{fig:vortex_energies}, document the full multi-geometry benchmarks summarized in the main text. At $U=1$ (Table~\ref{tab:u1} and Figs.~\ref{fig:tbkt_summary}--\ref{fig:length_scales}), note that all length scales are given in Euclidean coordinate units where the triangular and square bond length is $a = 1$ while the honeycomb bond length is $a = 1/\sqrt{3} \approx 0.58$. At $U=2$ (Table~\ref{tab:u2} and Figs.~\ref{fig:u2_ladder}--\ref{fig:u2_sizes}), the pair size shrinks below two lattice spacings on all geometries, bringing level~B within $20\%$ of levels~P and~C on the gaskets while non-cosine flattening lowers $T_P$ and $T_C$ below $T_B$ on the carpet and filled parents. Finally, Fig.~\ref{fig:vortex_energies} and Table~\ref{tab:u2barriers} detail the perimeter-ordered vortex creation energies $E_1$ and exterior escape barriers $B_{\mathrm{out}}$ across all three fractal families at $U=1$ and $U=2$.
 
 \begin{table*}[t]
 \caption{Weak-coupling ($U=1$, lead width $w=3$) benchmark across the six systems: filling $\langle n\rangle$, mean-field pairing scale $\Tmf$, two-terminal crossovers $T_A$ and $T_B, T_P, T_{C0}$ [reported as $T_\times / T_{50}$; Eq.~\eqref{eq:T50_def}], stiffness ratio $R = \rlead/\rho_{\mathrm{harm}}$, zero-temperature length scales ($\xi_{\mathrm{pair}}, \xi_K, \xi_{\mathrm{GL}}$), and nearest-neighbor kernel fraction $f_{\mathrm{NN}}$.}
@@ -1126,7 +1136,7 @@ Honeycomb gasket $G=4$ & 0.665 & 0.046--0.048 & 0.0383 & 0.0133/0.0106 & 0.0086/
 \end{table*}
 
 \begin{table*}[t]
-\caption{Four-rung fixed-lead benchmark at $U=2$, lead width $w=1$, and fixed filling across ten lattices: zero-temperature stiffness $\rho_A(T\to 0)$, pairing scale $\Tmf$, BKT crossover temperatures $T_A, T_B, T_P, T_C$ at $\rho(T) = 2T/\pi$, and ratios $T_P/T_B$, $T_C/T_B$. Uncertainties in the last digit are in parentheses ($<5\times 10^{-5}$ where omitted). For the $G=5$ triangular gasket, $T_P$ was not extended down to the crossing.}
+\caption{Four-level fixed-lead benchmark at $U=2$, lead width $w=1$, and fixed filling across ten lattices: zero-temperature stiffness $\rho_A(T\to 0)$, pairing scale $\Tmf$, BKT crossover temperatures $T_A, T_B, T_P, T_C$ at $\rho(T) = 2T/\pi$, and ratios $T_P/T_B$, $T_C/T_B$. Uncertainties in the last digit are in parentheses ($<5\times 10^{-5}$ where omitted). For the $G=5$ triangular gasket, $T_P$ was not extended down to the crossing.}
 \label{tab:u2}
 \begin{ruledtabular}
 \begin{tabular}{lcccccccc}
@@ -1147,11 +1157,11 @@ Honeycomb parent $G=0$ & 0.1315 & 0.19--0.21 & 0.1327 & 0.0806(1) & 0.0458(3) & 
 \end{table*}
 
 \begin{table*}[t]
-\caption{Single-vortex creation energies $E_1$ and exterior escape barriers $B_{\mathrm{out}}$ [in units of $\bar{J}(T)$] at $U=2$ across Rung~B (XY with $J_b$), Rung~P (frozen-amplitude BdG), and Rung~C (full BdG), where $n$ is the number of metastable lacunae of perimeter $P$ (out of $9, 3, 1$ on gaskets and $8, 8, 1$ on the carpet). On the $G=4$ triangular gasket, the three largest lacuna scales ($P = 48, 24, 12$) are listed, omitting the smallest $P = 6$ lacunae.}
+\caption{Single-vortex creation energies $E_1$ and exterior escape barriers $B_{\mathrm{out}}$ [in units of $\bar{J}(T)$] at $U=2$ across level~B (XY with $J_b$), level~P (frozen-amplitude BdG), and level~C (full BdG), where $n$ is the number of metastable lacunae of perimeter $P$ (out of $9, 3, 1$ on gaskets and $8, 8, 1$ on the carpet). On the $G=4$ triangular gasket, the three largest lacuna scales ($P = 48, 24, 12$) are listed, omitting the smallest $P = 6$ lacunae. For the $P = 96$ honeycomb lacuna, the level-C barrier is obtained by relaxing from the converged level-P path.}
 \label{tab:u2barriers}
 \begin{ruledtabular}
 \begin{tabular}{lccccccc}
- & & \multicolumn{2}{c}{XY with $J_b$ (Rung B)} & \multicolumn{2}{c}{BdG frozen amp.\ (Rung P)} & \multicolumn{2}{c}{BdG full (Rung C)} \\
+ & & \multicolumn{2}{c}{XY with $J_b$ (level B)} & \multicolumn{2}{c}{BdG frozen amp.\ (level P)} & \multicolumn{2}{c}{BdG full (level C)} \\
 System & $P$ & $E_1$ & $B_{\mathrm{out}}$ & $n$, $E_1$ & $B_{\mathrm{out}}$ & $n$, $E_1$ & $B_{\mathrm{out}}$ \\
 \colrule
 Triangular $G=4$ ($T=0.0245$) & 12 & 4.74 & 1.70 & 9, 4.98 & 0.75--0.95 & 3, 4.33 & 0.01--1.74 \\
@@ -1172,7 +1182,7 @@ Honeycomb $G=4$ ($T=0.0285$) & 24 & 1.47 & 1.54 & 9, 1.76 & 0.35--0.42 & 9, 1.74
 \begin{figure*}[t]
 \centering
 \includegraphics[width=0.74\textwidth]{tbkt_summary.png}
-\caption{Two-terminal superfluid stiffness $\rho(T)$ at $U=1$ across the six geometries: Rung~A (orange; $w=0$ dotted, $w=3$ solid, $w=6$ dashed), harmonic-twist bound $\rho_\chi$ at $w=3$ (black), Rung~B (blue; $w=0$ open, $w=3$ filled), and Rung~C0 at $w=3$ (green). Crosses mark intersections with $2T/\pi$; shaded bands indicate $\Tmf$.}
+\caption{Two-terminal superfluid stiffness $\rho(T)$ at $U=1$ across the six geometries: level~A (orange; $w=0$ dotted, $w=3$ solid, $w=6$ dashed), harmonic-twist bound $\rho_\chi$ at $w=3$ (black), level~B (blue; $w=0$ open, $w=3$ filled), and level~C0 at $w=3$ (green). Crosses mark intersections with $2T/\pi$; shaded bands indicate $\Tmf$.}
 \label{fig:tbkt_summary}
 \end{figure*}
 
@@ -1186,14 +1196,14 @@ Honeycomb $G=4$ ($T=0.0285$) & 24 & 1.47 & 1.54 & 9, 1.76 & 0.35--0.42 & 9, 1.74
 \begin{figure*}[t]
 \centering
 \includegraphics[width=0.90\textwidth]{u2_ladder.png}
-\caption{Four-rung stiffness $\rho(T)$ at $U=2$ ($w=1$, fixed filling) across fractal and parent lattices: Rung~A (orange), Rung~B (blue solid for $w=1$, dashed for $w=3$), Rung~P (purple diamonds), and Rung~C (green triangles), with the BKT line $2T/\pi$ (grey dashed).}
+\caption{Four-level stiffness $\rho(T)$ at $U=2$ ($w=1$, fixed filling) across fractal and parent lattices: level~A (orange), level~B (blue solid for $w=1$, dashed for $w=3$), level~P (purple diamonds), and level~C (green triangles), with the BKT line $2T/\pi$ (grey dashed).}
 \label{fig:u2_ladder}
 \end{figure*}
 
 \begin{figure*}[t]
 \centering
 \includegraphics[width=0.78\textwidth]{u2_sizes.png}
-\caption{Generation scaling of $\rho(T)$ at $U=2$ ($w=1$) on the triangular (left) and honeycomb (right) gaskets for $G=3$ (open, dotted), $G=4$ (filled, solid), and $G=5$ (dashed) across Rungs~B (blue), P (purple), and C (green).}
+\caption{Generation scaling of $\rho(T)$ at $U=2$ ($w=1$) on the triangular (left) and honeycomb (right) gaskets for $G=3$ (open, dotted), $G=4$ (filled, solid), and $G=5$ (dashed) across levels~B (blue), P (purple), and C (green).}
 \label{fig:u2_sizes}
 \end{figure*}
 
