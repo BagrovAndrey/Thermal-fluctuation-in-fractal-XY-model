@@ -216,10 +216,13 @@ $\Delta_i \neq 0$ disappears.
 
 To include thermal fluctuations of both the amplitude and the phase of
 $\Delta_i = |\Delta_i|e^{i\theta_i}$, we use the static-path
-approximation~\cite{MASD05,DMA07,EM10}. The pairing field is taken to be
-static in imaginary time, and for each configuration of $\Delta_i$ the
-fermions are treated exactly through the BdG spectrum $E_n[\Delta]$. This gives
-the free-energy functional
+approximation~\cite{MASD05,DMA07,EM10}. In the Hubbard--Stratonovich path
+integral for the partition function (Appendix~\ref{app:hessian}), the
+auxiliary pairing field $\Delta_i(\tau)$ is restricted to its zero bosonic
+Matsubara frequency ($\Omega_m = 0$), so that $\Delta_i(\tau) \equiv \Delta_i$
+is independent of imaginary time $\tau$. For each static configuration of
+$\Delta_i$, the quadratic fermionic integral is evaluated through the BdG
+spectrum $E_n[\Delta]$, yielding the free-energy functional
 \begin{equation}
 F[\Delta] = \sum_i \frac{|\Delta_i|^2}{U} - T\sum_n \ln\left(1 + e^{-E_n[\Delta]/T}\right),
 \label{eq:F_static_path}
@@ -227,10 +230,10 @@ F[\Delta] = \sum_i \frac{|\Delta_i|^2}{U} - T\sum_n \ln\left(1 + e^{-E_n[\Delta]
 which we sample with the weight $e^{-F[\Delta]/T}$ by hybrid Monte Carlo
 (HMC)~\cite{DKPR87,Nea11}, keeping the Hartree potential
 $-U n_{i\bar{\sigma}}(T)$ fixed at its self-consistent profile at temperature
-$T$. The static-path approximation retains all classical fluctuations of the
-pairing field but neglects its quantum (time-dependent) fluctuations; the
-latter were studied for the gaskets at $T = 0$ in
-Ref.~\cite{Canyellas2026quantum}.
+$T$. Retaining only the $\Omega_m = 0$ mode captures all classical (thermal)
+spatial fluctuations of the pairing field while neglecting its quantum
+(nonzero-frequency) fluctuations; the latter were studied for the gaskets at
+$T = 0$ in Ref.~\cite{Canyellas2026quantum}.
 
 The flakes have open boundaries, and on a fractal graph a uniform phase
 gradient is not compatible with current conservation, so the helicity modulus
@@ -787,7 +790,7 @@ where $G_0$ denotes the superconducting BdG Green's function evaluated at the se
 \Omega_{\mathrm{MF}} = \sum_i \frac{|\Delta_i^{(0)}|^2}{U} - \frac{1}{\beta}\sum_{E_\nu > 0} \ln\left[2\cosh\left(\frac{\beta E_\nu}{2}\right)\right] + \Omega_{\mathrm{const}}.
 \label{eq:A14}
 \end{equation}
-Here $\Omega_{\mathrm{const}}$ collects the normal-ordering trace $\Tr h_\downarrow$ and the Hartree double-counting terms $U\sum_i n_{i\uparrow}n_{i\downarrow}$ required by the self-consistent decoupling. While these constants are essential when comparing absolute grand potentials of competing saddle points, they are independent of the Peierls bond phases when the density is held fixed and therefore drop out of the quadratic phase-response derivatives below.
+Here $\Omega_{\mathrm{const}}$ collects the normal-ordering trace $\Tr h_\downarrow$ and the Hartree double-counting terms $U\sum_i n_{i\uparrow}n_{i\downarrow}$ required by the self-consistent decoupling. While these constants are essential when comparing absolute grand potentials of competing saddle points, they are independent of the Peierls bond phases when the density is held fixed and therefore drop out of the quadratic phase-response derivatives below. The same Matsubara summation applies to any imaginary-time-independent configuration $\Delta_i(\tau) = \Delta_i$, not only to the saddle point $\Delta^{(0)}$; in the $2N\times 2N$ spin-singlet BdG representation of Eq.~\eqref{eq:H_bdg_matrix}, where each positive level is counted once rather than twice as in the doubled $4N\times 4N$ Nambu space, the resulting $\Delta$-dependent part of $\Omega[\Delta]$ coincides with the static-path functional $F[\Delta]$ in Eq.~\eqref{eq:F_static_path}.
 
 \subsection{Phase-only approximation and gauge rotation}
 
