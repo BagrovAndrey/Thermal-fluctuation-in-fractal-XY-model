@@ -161,17 +161,15 @@ and~\ref{app:benchmark}.
 
 \begin{figure*}[t]
 \centering
-\includegraphics[width=0.94\textwidth]{fig1_pairing_vs_coherence.png}
-\caption{Pair formation and phase coherence on the $G=4$ triangular gasket
-($N=366$) and the filled $G=0$ parent triangle ($N=561$) at $U=1$, $\mu=1.15$,
-$w=3$. (a)~Two-terminal stiffness $\rho(T)$ from full static-path HMC
-(level~C0); the dashed line is $2T/\pi$ and the shaded bands mark $\Tmf$.
-(b)~Equal-time pair correlator $G(r)/G(0)$ on the gasket at
-$T/T_{C0} \approx 0.36$, $1.4$, and $4.0$. In panel~(b), the slight upturn at
-$r \gtrsim 12$ ($1.43\,T_{C0}$) reflects the phase-pinned leads at zero twist,
-and the $4\,T_{C0}$ curve terminates at $r = 9$ where $G(r)$ reaches the Monte
-Carlo noise floor.}
-\label{fig:pairing_vs_coherence}
+\includegraphics[width=0.88\textwidth]{fig_harmonic_profile.png}
+\caption{Two-terminal lead geometry and discrete harmonic profile $u_i$
+solving $\sum_{j \in \mathcal{N}(i)}(u_i - u_j) = 0$ on free interior sites
+between pinned leads $\mathcal{L}$ ($u_i = 0$, blue squares) and $\mathcal{R}$
+($u_i = 1$, red squares), shown for the $G=3$ Sierpi\'nski carpet ($N=512$,
+left) and the $G=4$ triangular Sierpi\'nski gasket ($N=366$, right) with
+minimal lead width $w = 0$. Finite-width leads ($w = 1, 3, 6$) are constructed
+analogously (Appendix~\ref{app:benchmark}).}
+\label{fig:harmonic_profile}
 \end{figure*}
 
 \subsection{Model and observables}
@@ -243,7 +241,7 @@ on a left lead $\mathcal{L}$ and to $\phi$ on a right lead $\mathcal{R}$, both
 of width $w$, and the twist is distributed over the flake along the discrete
 harmonic profile $u_i$, which equals $0$ on $\mathcal{L}$ and $1$ on
 $\mathcal{R}$ and satisfies $\sum_{j \in \mathcal{N}(i)}(u_i - u_j) = 0$ on
-the remaining sites (Appendix~\ref{app:benchmark}). We define the
+the remaining sites (Fig.~\ref{fig:harmonic_profile}; see also Appendix~\ref{app:benchmark}). We define the
 two-terminal stiffness as
 \begin{equation}
 \begin{aligned}
@@ -283,6 +281,21 @@ mean-field values $|\Delta_i^{(0)}(T)|$ and only the phases fluctuating;
 HMC samplers, labeled C0 (at $U=1$) and C (at $U=2$); both sample the same
 functional. The corresponding crossover temperatures are denoted $T_A$,
 $T_B$, $T_P$, and $T_{C0}$ or $T_C$.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.94\textwidth]{fig1_pairing_vs_coherence.png}
+\caption{Pair formation and phase coherence on the $G=4$ triangular gasket
+($N=366$) and the filled $G=0$ parent triangle ($N=561$) at $U=1$, $\mu=1.15$,
+$w=3$. (a)~Two-terminal stiffness $\rho(T)$ from full static-path HMC
+(level~C0); the dashed line is $2T/\pi$ and the shaded bands mark $\Tmf$.
+(b)~Equal-time pair correlator $G(r)/G(0)$ on the gasket at
+$T/T_{C0} \approx 0.36$, $1.4$, and $4.0$. In panel~(b), the slight upturn at
+$r \gtrsim 12$ ($1.43\,T_{C0}$) reflects the phase-pinned leads at zero twist,
+and the $4\,T_{C0}$ curve terminates at $r = 9$ where $G(r)$ reaches the Monte
+Carlo noise floor.}
+\label{fig:pairing_vs_coherence}
+\end{figure*}
 
 \subsection{Triangular gasket versus filled triangle}
 
@@ -1077,13 +1090,6 @@ Square ($27\times 27$) & $G=0,\ n=27$ & 729 & 1404 & $2$ & Filled parent \\
 \end{tabular}
 \end{ruledtabular}
 \end{table*}
-
-\begin{figure}[t]
-\centering
-\includegraphics[width=\columnwidth]{fig_harmonic_profile.png}
-\caption{Two-terminal contact geometry and discrete harmonic twist potential $u_i$ on (left) the $G=3$ Sierpi\'nski carpet ($N=512$) and (right) the $G=4$ triangular gasket ($N=366$), with pinned leads $\mathcal{L}$ ($u_i = 0$, blue) and $\mathcal{R}$ ($u_i = 1$, red).}
-\label{fig:harmonic_profile}
-\end{figure}
 
 For fixed-contact stiffness measurements~\cite{FBJ73}, we impose a phase twist $\phi$ between pinned leads $\mathcal{L}$ and $\mathcal{R}$ of width $w$ along the discrete harmonic profile $u_i$ solving $u_i = 0$ ($i \in \mathcal{L}$), $u_i = 1$ ($i \in \mathcal{R}$), and $\sum_{j \in \mathcal{N}(i)}(u_i - u_j) = 0$ on free interior sites (Fig.~\ref{fig:harmonic_profile}), with $a_{ij} = u_i - u_j$ and $g_0 = \sum_{\langle i,j\rangle} a_{ij}^2$. Defining $H_p = \partial^p H(\phi)/\partial\phi^p|_{\phi=0}$ (evaluated in HMC via the Hellmann--Feynman force for $H_1$ and central difference $h = 0.02$ for $H_2$), the second- and fourth-order helicity moduli are $\Upsilon_2 \equiv \rho = K_2/g_0$ and $\Upsilon_4 = K_4/g_0$~\cite{Minnhagen2003}, where
 \begin{align}
