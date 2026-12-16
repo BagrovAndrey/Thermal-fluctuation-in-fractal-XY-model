@@ -234,27 +234,29 @@ spatial fluctuations of the pairing field while neglecting its quantum
 $T = 0$ in Ref.~\cite{Canyellas2026quantum}.
 
 The flakes have open boundaries, and on a fractal graph a uniform phase
-gradient is not compatible with current conservation, so the helicity modulus
-cannot be defined with twisted boundary conditions as on a periodic lattice.
-We therefore use a two-terminal geometry. The pairing phase is fixed to zero
-on a left lead $\mathcal{L}$ and to $\phi$ on a right lead $\mathcal{R}$, both
-of width $w$, and the twist is distributed over the flake along the discrete
-harmonic profile $u_i$, which equals $0$ on $\mathcal{L}$ and $1$ on
-$\mathcal{R}$ and satisfies $\sum_{j \in \mathcal{N}(i)}(u_i - u_j) = 0$ on
-the remaining sites (Fig.~\ref{fig:harmonic_profile}; see also Appendix~\ref{app:benchmark}). We define the
-two-terminal stiffness as
+gradient is incompatible with current conservation, so the helicity modulus
+cannot be defined with periodic twisted boundary conditions. We therefore use
+a two-terminal geometry. We pin the pairing phase to $0$ on a left lead
+$\mathcal{L}$ and to $\phi$ on a right lead $\mathcal{R}$ (both of width $w$),
+and denote by $Z(\phi)$ the partition function subject to these boundary
+conditions, with total free energy $F_{\mathrm{tot}}(\phi) = -T\ln Z(\phi)$.
+To factor out the purely geometric conductance of the graph, we solve the
+discrete Laplace equation $\sum_{j \in \mathcal{N}(i)}(u_i - u_j) = 0$ on the
+free sites (where $\mathcal{N}(i)$ are the nearest neighbors of site $i$) with
+$u_i = 0$ on $\mathcal{L}$ and $u_i = 1$ on $\mathcal{R}$
+(Fig.~\ref{fig:harmonic_profile}; see also Appendix~\ref{app:benchmark}).
+Viewing the graph as a network of unit resistors, $u_i \in [0,1]$ is the
+voltage profile and $g_0 = \sum_{\langle i,j\rangle}(u_i - u_j)^2$ is the
+two-terminal conductance (the graph analog of the aspect ratio $L_y/L_x$).
+We define the normalized two-terminal stiffness as
 \begin{equation}
-\begin{aligned}
-\rho(T) &= \frac{K_2(T)}{g_0}, \qquad K_2 = \left.\frac{\partial^2 F_{\mathrm{tot}}(\phi)}{\partial\phi^2}\right|_{\phi=0}, \\
-g_0 &= \sum_{\langle i,j\rangle}(u_i - u_j)^2,
-\end{aligned}
+\rho(T) = \frac{K_2(T)}{g_0}, \qquad
+K_2(T) = \left.\frac{\partial^2 F_{\mathrm{tot}}(\phi)}{\partial\phi^2}\right|_{\phi=0}.
 \label{eq:rho_main}
 \end{equation}
-where $F_{\mathrm{tot}}(\phi) = -T\ln Z(\phi)$ and $g_0$ is the harmonic
-conductance of the graph with unit bond couplings. With this normalization, a
-uniform XY model with coupling $J$ has $\rho = J$ at $T = 0$ on any graph, so
-$\rho$ measures the stiffness per unit network conductance and is not affected
-by the different conductances of the graphs themselves.
+For a uniform XY model with coupling $J$ at $T = 0$, the twist energy is
+$\frac{1}{2} J g_0 \phi^2$, so this normalization gives $\rho(0) = J$ on any
+graph.
 
 In a finite system $\rho(T)$ decreases smoothly with temperature. We define
 the coherence crossover temperature $T_\times$ by $\rho(T_\times) =
